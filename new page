@@ -1,0 +1,53 @@
+<!-- colours used:
+    #ead2ce (small boxes)
+    #d3eaee (main page)-->
+<html lang="en-US">
+    <head>
+        <title>Tom Pickett</title>
+        <meta charset="UTF-8" />
+        <style>
+            details {
+                line-height: 2;
+                border: 1px solid #aaa;
+                border-radius: 4px;
+                padding: 1px 3px 1px;
+                margin: 3px;
+            }
+
+            summary {
+                font-weight: bold;
+                margin: 0 0 0;
+                padding: 3px;
+            }
+
+            
+            .content {
+                max-width: 650px;
+            }
+            body {
+		text-align: left;
+		margin: 20;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+            <br />
+            <h1>Tom Pickett</h1>
+            <img
+                src="img/dithered.png"
+                alt="A photo of me"
+                style="width: 250px; height: 250px"
+            />
+        </div>
+        <h3>School/Work</h3>
+        <ul>
+	    <li>Studying computer science at the University of California, San Diego. <i>09-2026 .. Present</i></li>
+            <li>Software engineering internship at Amazon. <i>09-2026 .. 11-2026</i></li>
+        <li>
+            Studied electrical engineering at the University of California, Los
+            Angeles. <i>09-2022 .. 06-2026</i>
+        </li>
+		</ul>
+    </body>
+</html>
