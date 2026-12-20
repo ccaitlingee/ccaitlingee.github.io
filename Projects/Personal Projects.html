@@ -36,7 +36,45 @@ a:hover {
 
 html {
     scrollbar-gutter: stable; overflow-y: scroll;}
-       
+
+/* holds all the photos; they start on the left and wrap to the next row */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+/* one photo plus its hover text */
+.container {
+    position: relative;
+    width: 300px;
+}
+
+/* rectangle shape: 4 wide by 3 tall, cropped instead of squished */
+.image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* dark box with text that fades in on hover */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+    opacity: 0;
+    transition: .5s ease;
+}
+.container:hover .overlay {
+    opacity: 1;
+}
 </style>
 
 <html lang="en-US">
@@ -60,11 +98,15 @@ html {
 			
 		</div>
 
-		<div>
-		<span style="letter-spacing: 3px;">
-		<h3>FOOD</h3></span>
-			
-		</div>
+	<span style="letter-spacing: 3px;">
+    <h1>PHOTOS</h1></span>
+
+    <div class="gallery">
+
+        <div class="container">
+            <img class="image" src="raspberry cake.png" alt="raspberry and pistachio cake">
+            <div class="overlay">a july birthday cake</div>
+        </div>
 
 		<div>
 		<span style="letter-spacing: 3px;">
