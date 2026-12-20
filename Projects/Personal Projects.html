@@ -54,19 +54,21 @@ html {
 /* rectangle shape: 4 wide by 3 tall, cropped instead of squished */
 .image {
     display: block;
-    width: 250;
+    height: 200;
     object-fit: contain;
 }
 
-/* dark box with text that fades in on hover */
+	/* box to surround text */
 .overlay {
     position: absolute;
-    bottom: 0;
-    width: 100%;
-    background-color: rgba(0, 0, 0, 0.5) !important;
-    color: #FAF9F6;
-    padding: 10px;
-    font-size: 12px;
+    bottom: 10px;
+    left: 10px;
+    width: fit-content;
+    max-width: calc(100% - 20px);
+    background-color: rgba(250, 249, 246, 0.9) !important;
+    color: #333333;
+    padding: 6px 12px;
+    font-size: 14px;
     text-align: left;
     opacity: 0;
     transition: .5s ease;
@@ -85,11 +87,11 @@ html {
     <body>
          <div style="text-align:right;">
 			<br>
-			<p><a href="../index.html">HOME</a> &emsp; <a href="../Work.html">WORK</a> &emsp; <a href="./Projects/Personal Projects.html">PROJECTS</a></span>		</div>
+			<p><a href="../index.html">HOME</a> &emsp; <a href="../Work.html">WORK</a> &emsp; <a href="./Projects/Personal Projects.html">PERSONAL</a></span>		</div>
 				
 		<div class="content">
 			<span style="letter-spacing: 3px; font-weight: normal">
-            <h1>PROJECTS</h1></span>		</div>
+            <h1>PERSONAL</h1></span>		</div>
 		
 		<div>
 		<span style="letter-spacing: 3px;">
@@ -105,7 +107,12 @@ html {
         <div class="container">
             <img class="image" src="raspberry cake.png" alt="raspberry and pistachio cake">
             <div class="overlay">a july birthday cake</div>
-        </div></div>
+        </div>
+		<div class="container">
+            <img class="image" src="tomato focaccia.png" alt="tomato rosemary focaccia">
+            <div class="overlay">the first new york focaccia</div>
+        </div>
+	</div>
 
 		<div>
 		<span style="letter-spacing: 3px;">
@@ -144,5 +151,5 @@ Entertaining twist on the tradwife and mommy vlogger trend. It was easy to read 
     <div>
 			<br>
 			<span style="text-align:left;">
-			<p><a href="../index.html">HOME</a> &emsp; <a href="../Work.html">WORK</a> &emsp; <a href="./Projects/Personal Projects.html">PROJECTS</a></span>
+			<p><a href="../index.html">HOME</a> &emsp; <a href="../Work.html">WORK</a> &emsp; <a href="./Projects/Personal Projects.html">PERSONAL</a></span>
 		</div>
